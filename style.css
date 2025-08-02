@@ -1,0 +1,126 @@
+/* === Global Styles === */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: url('assets/20250724_2305_Neon Engineering Animation_simple_compose_01k0yp6fzzf2x82bg2rba19q3p.png') no-repeat center center fixed;
+  background-size: cover;
+  color: #e0e0e0;
+  position: relative;
+  z-index: 0;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: -1;
+}
+
+/* === Header Section === */
+header {
+  width: 100%;
+  background-color: rgba(37, 37, 39, 0.216);
+  color: white;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  margin-bottom: 1rem;
+}
+
+/* === Navigation === */
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* === Full-width Sections === */
+section {
+  padding: 3rem 5vw;
+  margin: 1rem 0;
+  width: 100%;
+  background-color: rgba(20, 20, 30, 0.85);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  border-radius: 10px;
+}
+
+/* === Headings & Highlights === */
+h2 {
+  color: #00ffff;
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+}
+
+/* === Cards (Projects & Jobs) === */
+.project, .job {
+  background: rgba(0, 0, 30, 0.5);
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid #00ffff;
+  border-radius: 6px;
+}
+
+/* === Lists === */
+ul {
+  padding-left: 1.5rem;
+}
+
+/* === Forms === */
+form label {
+  display: block;
+  margin-top: 1rem;
+  color: #ccc;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 0.5rem;
+  border: 1px solid #444;
+  border-radius: 5px;
+  background: #222;
+  color: #eee;
+}
+
+form button {
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #00cccc;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+form button:hover {
+  background-color: #009999;
+}
+
+/* === Footer === */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: rgba(47, 47, 51, 0.095);
+  color: white;
+}
